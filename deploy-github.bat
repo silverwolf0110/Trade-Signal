@@ -57,12 +57,14 @@ exit /b 0
 :update
 git add -A
 git diff --cached --quiet
+if errorlevel 1 git commit -m "Data update %date% %time%"
+echo.
+echo Pushing to GitHub...
+git push
 if errorlevel 1 (
-  git commit -m "Data update %date% %time%"
-  git push
+  echo Push failed - check your internet connection, then run this again.
+) else (
   echo.
   echo Updates pushed. GitHub Pages refreshes within a minute or two.
-) else (
-  echo Nothing new to publish.
 )
 pause
