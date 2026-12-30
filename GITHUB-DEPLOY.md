@@ -30,6 +30,14 @@ fresh results, without the site needing a rebuild.
 
 ## Daily workflow
 
+**Automatic (active):** a DSH Automation task named *Daily stock data update and GitHub
+publish* runs every day at **08:00 Asia/Shanghai** while DeepSeek Harness is running.
+It fetches fresh market data, has the harness cloud model write the analysis through the
+pipeline validator, pushes the updated data, and verifies the live site. Missed runs are
+caught up when the app starts again. Manage it from *Automation tasks* in DeepSeek Harness.
+
+**Manual:**
+
 ```
 run-ai.bat            (AI analyzes the market, writes data.json + performance.json)
 deploy-github.bat     (publishes the new data — one double-click)
