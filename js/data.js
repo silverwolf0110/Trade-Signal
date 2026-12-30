@@ -1,258 +1,392 @@
-/* Stock Signals — recommendation data.
- *
- * THIS IS SAMPLE DATA for demonstrating the dashboard. Replace window.RECS with
- * output from your own research pipeline. Field-by-field schema: see README.md.
- * Keep this file valid JavaScript — the page loads it directly, no build step.
- */
+/* AI-generated data - written by pipeline.py. Do not edit by hand. */
 window.RECS = {
-  asOf: "2026-12-30",
-  sample: true,
-  indices: [
+  "asOf": "2026-12-29",
+  "sample": false,
+  "generatedAt": "2026-12-30T11:23:53+00:00",
+  "provider": "deepseek-account",
+  "model": "deepseek-flash",
+  "market": {
+    "regime": "neutral",
+    "headline": "Low-volatility tape near 20-day highs, but long-term trend signals stay mixed.",
+    "summary": "SPY sits 1.82% above its 20-day average and in the top of its 20-day range, while the VIX at 15.7 is down 9.51% over five days and near the bottom of its own range. QQQ has gained 2.52% over 20 days and trades above its 20- and 50-day averages, but SPY and DIA remain just below their 50- and 200-day averages and QQQ is below its 200-day average. Leadership is concentrated in high-momentum names such as AVGO, PLTR and META, so we stay selective and favor pullbacks over chasing.",
+    "keyRisks": [
+      "Indices are near the top of their 20-day range, leaving little cushion for a risk-off reversal",
+      "SPY, DIA and QQQ remain below or near long-term moving averages, so the uptrend is not broad-based",
+      "High-beta semiconductor names show elevated volatility (AVGO 56.3%, AMD 84.5% annualized)"
+    ]
+  },
+  "indices": [
     {
-      name: "S&P 500", ticker: "SPY", value: 692.14, change: 0.42,
-      spark: [684.2, 685.9, 683.1, 686.4, 688.0, 687.2, 689.5, 690.1, 688.4, 690.8, 691.6, 690.2, 692.5, 692.14]
+      "name": "S&P 500",
+      "ticker": "SPY",
+      "value": 736.27,
+      "change": -0.31,
+      "spark": [
+        724.75,
+        703.5,
+        705.29,
+        697.43,
+        688.57,
+        696.15,
+        719.14,
+        727.39,
+        731.48,
+        728.7,
+        734.44,
+        740.23,
+        738.58,
+        736.27
+      ]
     },
     {
-      name: "Nasdaq 100", ticker: "QQQ", value: 621.87, change: 0.65,
-      spark: [612.4, 614.9, 611.2, 615.8, 618.3, 616.1, 619.7, 621.0, 618.6, 622.4, 623.8, 620.9, 624.1, 621.87]
+      "name": "Nasdaq 100",
+      "ticker": "QQQ",
+      "value": 674.72,
+      "change": -0.58,
+      "spark": [
+        653.69,
+        632.6,
+        640.57,
+        631.8,
+        626.53,
+        638.94,
+        667.39,
+        677.9,
+        677.99,
+        669.19,
+        677.26,
+        680.84,
+        678.67,
+        674.72
+      ]
     },
     {
-      name: "Dow 30", ticker: "DIA", value: 471.33, change: -0.08,
-      spark: [472.8, 470.2, 471.9, 469.5, 471.0, 472.6, 470.8, 472.2, 473.0, 471.1, 469.8, 471.5, 472.9, 471.33]
+      "name": "Dow 30",
+      "ticker": "DIA",
+      "value": 503.8,
+      "change": -0.06,
+      "spark": [
+        507.6,
+        491.58,
+        490.21,
+        485.31,
+        477.56,
+        479.43,
+        490.23,
+        495.34,
+        497.38,
+        497.12,
+        500.17,
+        504.53,
+        504.08,
+        503.8
+      ]
     },
     {
-      name: "Volatility", ticker: "VIX", value: 14.80, change: -3.20,
-      spark: [16.8, 17.2, 16.4, 15.9, 16.3, 15.6, 15.1, 15.5, 14.9, 15.3, 14.6, 14.2, 15.1, 14.80]
+      "name": "Volatility",
+      "ticker": "VIX",
+      "value": 15.7,
+      "change": 0.96,
+      "spark": [
+        26.23,
+        23.25,
+        24.61,
+        25.4,
+        23.77,
+        20.38,
+        17.39,
+        17.0,
+        17.35,
+        15.68,
+        14.82,
+        15.43,
+        15.55,
+        15.7
+      ]
     }
   ],
-  stocks: [
+  "stocks": [
     {
-      symbol: "NVDA", name: "NVIDIA Corp.", sector: "Semiconductors",
-      action: "strong_buy", score: 88, risk: "medium",
-      price: 186.40, target: 224.00, stopLow: 168.00,
-      entryZone: [178.00, 188.00], horizonDays: 7,
-      factors: { momentum: 91, trend: 88, volatility: 72, catalyst: 88 },
-      rationale: "Accelerating data-center demand keeps momentum intact; price is coiling just under resistance after a controlled pullback toward the 20-day average.",
-      catalysts: [
-        "Next-gen accelerator roadmap updates at January partner events",
-        "Cloud capex guidance from hyperscaler earnings next month"
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "action": "strong_buy",
+      "score": 86,
+      "risk": "low",
+      "price": 446.89,
+      "target": 475.0,
+      "stopLow": 430.0,
+      "entryZone": [
+        440.0,
+        447.0
       ],
-      risks: [
-        "Export-control headlines can gap the stock",
-        "Crowded positioning amplifies drawdowns"
+      "horizonDays": 8,
+      "factors": {
+        "momentum": 78,
+        "trend": 88,
+        "volatility": 90,
+        "catalyst": 62
+      },
+      "rationale": "Trades above all key averages (SMA20 +3.21%, SMA50 +5.67%, SMA200 +23.02%) with a 95.2% 20-day range position and modest 17.9% annualized volatility; the 3.28% five-day gain shows steady leadership.",
+      "catalysts": [
+        "Watch for continued closes above the 20-day average and a hold of the 95.2% range position",
+        "Monitor whether payment-volume headlines sustain the recent 3.28% five-day advance"
       ],
-      spark: [172, 169, 166, 170, 175, 181, 178, 176, 180, 184, 182, 185, 188, 186.4]
+      "risks": [
+        "A 17.9% volatility reading is low, but a broad market pullback could still drag Visa toward its 50-day average",
+        "Range position of 95.2% leaves limited room before a mean-reversion dip"
+      ],
+      "spark": [
+        439.72,
+        430.51,
+        429.4,
+        428.69,
+        417.06,
+        418.96,
+        423.64,
+        428.21,
+        432.7,
+        438.72,
+        440.76,
+        447.41,
+        447.08,
+        446.89
+      ]
     },
     {
-      symbol: "MSFT", name: "Microsoft Corp.", sector: "Technology",
-      action: "buy", score: 81, risk: "low",
-      price: 505.20, target: 560.00, stopLow: 472.00,
-      entryZone: [492.00, 510.00], horizonDays: 10,
-      factors: { momentum: 88, trend: 90, volatility: 85, catalyst: 60 },
-      rationale: "Steady uptrend on cloud and AI services demand; low-volatility profile suits a conservative swing entry near support.",
-      catalysts: [
-        "Azure growth reacceleration watch in the next earnings cycle",
-        "Copilot seat-expansion disclosures"
+      "symbol": "META",
+      "name": "Meta Platforms Inc.",
+      "sector": "Communication Services",
+      "action": "buy",
+      "score": 81,
+      "risk": "medium",
+      "price": 722.07,
+      "target": 770.0,
+      "stopLow": 685.0,
+      "entryZone": [
+        700.0,
+        722.0
       ],
-      risks: [
-        "Premium multiple is sensitive to rate moves"
+      "horizonDays": 7,
+      "factors": {
+        "momentum": 74,
+        "trend": 84,
+        "volatility": 58,
+        "catalyst": 60
+      },
+      "rationale": "Above SMA20 (+5.95%), SMA50 (+11.26%) and SMA200 (+14.49%) after a 13.99% 20-day gain; an 81.5% range position and 36.9% volatility fit a buy-on-strength setup.",
+      "catalysts": [
+        "Watch for a breakout above the 20-day high with the volume ratio improving from 0.63",
+        "Monitor follow-through after the flat five-day performance (-0.06%)"
       ],
-      spark: [492, 488, 495, 499, 503, 497, 494, 500, 507, 503, 508, 512, 507, 505.2]
+      "risks": [
+        "36.9% annualized volatility means a 5% drawdown is plausible",
+        "Recent headline flow is mixed; a failed breakout could retest the 20-day average"
+      ],
+      "spark": [
+        651.17,
+        649.34,
+        687.34,
+        659.14,
+        657.72,
+        677.91,
+        703.8,
+        712.46,
+        722.49,
+        732.04,
+        730.22,
+        736.89,
+        729.11,
+        722.07
+      ]
     },
     {
-      symbol: "LLY", name: "Eli Lilly & Co.", sector: "Healthcare",
-      action: "buy", score: 78, risk: "medium",
-      price: 942.50, target: 1040.00, stopLow: 878.00,
-      entryZone: [915.00, 950.00], horizonDays: 8,
-      factors: { momentum: 84, trend: 82, volatility: 70, catalyst: 80 },
-      rationale: "Obesity-drug franchise momentum continues; breakout attempt above recent range highs on above-average volume.",
-      catalysts: [
-        "New obesity-trial data readouts early next quarter",
-        "Manufacturing capacity-expansion updates"
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Semiconductors",
+      "action": "buy",
+      "score": 79,
+      "risk": "high",
+      "price": 397.98,
+      "target": 430.0,
+      "stopLow": 370.0,
+      "entryZone": [
+        385.0,
+        398.0
       ],
-      risks: [
-        "Drug-pricing policy headlines",
-        "Rich valuation vs. healthcare peers"
+      "horizonDays": 7,
+      "factors": {
+        "momentum": 82,
+        "trend": 86,
+        "volatility": 40,
+        "catalyst": 68
+      },
+      "rationale": "A 22.72% 20-day gain with price above SMA20 (+10.81%), SMA50 (+16.81%) and SMA200 (+7.53%); the 92.7% range position confirms strong momentum, though 56.3% volatility argues for sizing discipline.",
+      "catalysts": [
+        "Watch for a hold above the 20-day average after the 1.52% one-day pullback",
+        "Monitor whether AI-infrastructure news flow continues to support the breakout"
       ],
-      spark: [905, 912, 925, 918, 930, 944, 938, 951, 960, 947, 939, 948, 955, 942.5]
+      "risks": [
+        "56.3% annualized volatility can produce sharp reversals",
+        "At 92.7% of the 20-day range, chasing strength risks buying near a short-term top"
+      ],
+      "spark": [
+        316.37,
+        322.66,
+        350.8,
+        348.12,
+        349.95,
+        360.68,
+        389.05,
+        391.05,
+        399.79,
+        388.94,
+        399.65,
+        398.38,
+        404.12,
+        397.98
+      ]
     },
     {
-      symbol: "AVGO", name: "Broadcom Inc.", sector: "Semiconductors",
-      action: "buy", score: 76, risk: "medium",
-      price: 372.80, target: 415.00, stopLow: 348.00,
-      entryZone: [358.00, 375.00], horizonDays: 7,
-      factors: { momentum: 80, trend: 84, volatility: 76, catalyst: 74 },
-      rationale: "Custom-silicon backlog headlines support the trend; constructive consolidation above the 50-day average.",
-      catalysts: [
-        "Hyperscaler custom-chip volume commitments",
-        "Software-segment margin updates"
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "sector": "Technology",
+      "action": "buy",
+      "score": 77,
+      "risk": "high",
+      "price": 208.53,
+      "target": 225.0,
+      "stopLow": 193.0,
+      "entryZone": [
+        198.0,
+        208.0
       ],
-      risks: [
-        "Customer concentration among top AI buyers"
+      "horizonDays": 7,
+      "factors": {
+        "momentum": 84,
+        "trend": 84,
+        "volatility": 38,
+        "catalyst": 66
+      },
+      "rationale": "Up 23.84% over 20 days and above all key averages (SMA20 +9.32%, SMA50 +15.11%, SMA200 +30.76%) with a 93.9% range position; 44.4% volatility keeps risk high.",
+      "catalysts": [
+        "Watch for a decisive break above the high implied by the 93.9% range position",
+        "Monitor the volume ratio (0.77) for confirmation of the advance"
       ],
-      spark: [352, 348, 356, 361, 358, 365, 370, 366, 372, 377, 371, 375, 379, 372.8]
+      "risks": [
+        "44.4% annualized volatility and a 93.9% range position amplify pullback risk",
+        "Mixed recent headlines could trigger profit-taking"
+      ],
+      "spark": [
+        188.41,
+        180.87,
+        179.83,
+        175.89,
+        177.96,
+        182.96,
+        194.8,
+        204.26,
+        207.04,
+        205.75,
+        207.83,
+        208.16,
+        206.82,
+        208.53
+      ]
     },
     {
-      symbol: "META", name: "Meta Platforms Inc.", sector: "Communication Services",
-      action: "buy", score: 77, risk: "medium",
-      price: 668.40, target: 730.00, stopLow: 628.00,
-      entryZone: [640.00, 670.00], horizonDays: 8,
-      factors: { momentum: 82, trend: 85, volatility: 74, catalyst: 66 },
-      rationale: "Advertising demand resilient; trend channel intact with constructive relative strength vs. peers.",
-      catalysts: [
-        "AI ad-targeting rollout updates",
-        "Capex guidance commentary"
+      "symbol": "XOM",
+      "name": "Exxon Mobil Corp.",
+      "sector": "Energy",
+      "action": "buy",
+      "score": 74,
+      "risk": "medium",
+      "price": 162.84,
+      "target": 174.0,
+      "stopLow": 155.0,
+      "entryZone": [
+        158.0,
+        163.0
       ],
-      risks: [
-        "Regulatory rulings on platform fees"
+      "horizonDays": 7,
+      "factors": {
+        "momentum": 76,
+        "trend": 66,
+        "volatility": 62,
+        "catalyst": 60
+      },
+      "rationale": "The 4.45% five-day gain and 0.89% one-day rise have lifted price 3.13% above SMA20 and 3.22% above SMA200; the 84.3% range position is constructive even though price is 1.58% below SMA50.",
+      "catalysts": [
+        "Watch for a reclaim of the 50-day average with the volume ratio holding near 0.72",
+        "Monitor energy-sector follow-through after the 0.89% one-day advance"
       ],
-      spark: [641, 636, 644, 651, 647, 655, 662, 657, 664, 671, 665, 672, 666, 668.4]
+      "risks": [
+        "Price remains slightly below its 50-day average",
+        "27.6% annualized volatility can quickly erase a 4.45% five-day gain"
+      ],
+      "spark": [
+        163.31,
+        161.01,
+        152.54,
+        151.23,
+        146.63,
+        146.9,
+        150.13,
+        154.31,
+        155.9,
+        158.67,
+        159.18,
+        160.16,
+        161.4,
+        162.84
+      ]
     },
     {
-      symbol: "PLTR", name: "Palantir Technologies", sector: "Technology",
-      action: "buy", score: 79, risk: "high",
-      price: 78.90, target: 92.00, stopLow: 70.50,
-      entryZone: [72.00, 82.00], horizonDays: 6,
-      factors: { momentum: 93, trend: 86, volatility: 38, catalyst: 78 },
-      rationale: "Strong momentum at a premium valuation with high volatility; only for risk-tolerant sizing, entry on shallow pullbacks.",
-      catalysts: [
-        "U.S. commercial AIP adoption metrics",
-        "New government contract awards"
+      "symbol": "COST",
+      "name": "Costco Wholesale Corp.",
+      "sector": "Consumer Staples",
+      "action": "watch",
+      "score": 68,
+      "risk": "low",
+      "price": 1056.83,
+      "target": 1110.0,
+      "stopLow": 1015.0,
+      "entryZone": [
+        1030.0,
+        1057.0
       ],
-      risks: [
-        "Extreme multiple vulnerable to de-rating",
-        "Insider-sale news flow"
+      "horizonDays": 8,
+      "factors": {
+        "momentum": 62,
+        "trend": 64,
+        "volatility": 86,
+        "catalyst": 52
+      },
+      "rationale": "Price is roughly flat versus SMA20 (-0.09%) and SMA50 (+0.14%) yet 7.03% above SMA200, with the lowest volatility among the picks (17.6%); a 49.2% range position signals a waiting game.",
+      "catalysts": [
+        "Watch for a breakout from the mid-range consolidation above the 20-day average",
+        "Monitor post-earnings commentary for confirmation of the recent 2.55% five-day gain"
       ],
-      spark: [70, 74, 71, 78, 82, 79, 85, 88, 83, 89, 86, 92, 88, 78.9]
-    },
-    {
-      symbol: "JPM", name: "JPMorgan Chase & Co.", sector: "Financials",
-      action: "buy", score: 74, risk: "low",
-      price: 312.60, target: 345.00, stopLow: 293.00,
-      entryZone: [302.00, 315.00], horizonDays: 8,
-      factors: { momentum: 78, trend: 80, volatility: 84, catalyst: 72 },
-      rationale: "Net-interest-income tailwind with clean technicals; higher-low structure intact above the rising 50-day.",
-      catalysts: [
-        "Q4 bank-earnings kick-off sets the tone",
-        "Capital-return guidance"
+      "risks": [
+        "The 20-day change of -2.12% shows momentum is not yet positive",
+        "A 49.2% range position offers no clear directional edge"
       ],
-      risks: [
-        "Credit-loss reserve revisions"
-      ],
-      spark: [301, 298, 304, 308, 305, 309, 314, 311, 316, 319, 315, 318, 314, 312.6]
-    },
-    {
-      symbol: "CAT", name: "Caterpillar Inc.", sector: "Industrials",
-      action: "buy", score: 73, risk: "medium",
-      price: 566.10, target: 618.00, stopLow: 532.00,
-      entryZone: [550.00, 570.00], horizonDays: 9,
-      factors: { momentum: 76, trend: 79, volatility: 78, catalyst: 68 },
-      rationale: "Backlog strength and the infrastructure capex cycle; orderly uptrend with shallow pullbacks.",
-      catalysts: [
-        "Dealer-inventory normalization data",
-        "Infrastructure-funding disbursement pace"
-      ],
-      risks: [
-        "Machinery order softness in China"
-      ],
-      spark: [541, 537, 545, 551, 548, 555, 561, 557, 563, 570, 565, 571, 567, 566.1]
-    },
-    {
-      symbol: "V", name: "Visa Inc.", sector: "Financials",
-      action: "buy", score: 72, risk: "low",
-      price: 352.10, target: 384.00, stopLow: 332.00,
-      entryZone: [345.00, 355.00], horizonDays: 9,
-      factors: { momentum: 74, trend: 81, volatility: 88, catalyst: 58 },
-      rationale: "Payments volumes steady; quiet grinder above the 50-day with low drawdown risk.",
-      catalysts: [
-        "Cross-border travel volume trends",
-        "Consumer-payment growth prints"
-      ],
-      risks: [
-        "Routing and fee-regulation headlines"
-      ],
-      spark: [342, 344, 341, 346, 349, 347, 351, 354, 350, 355, 357, 353, 356, 352.1]
-    },
-    {
-      symbol: "AMD", name: "Advanced Micro Devices", sector: "Semiconductors",
-      action: "watch", score: 66, risk: "high",
-      price: 158.20, target: 182.00, stopLow: 145.00,
-      entryZone: [148.00, 160.00], horizonDays: 7,
-      factors: { momentum: 72, trend: 60, volatility: 48, catalyst: 70 },
-      rationale: "High-beta AI name in a wide base; attractive on strength, but position size accordingly.",
-      catalysts: [
-        "MI-series accelerator milestone updates",
-        "Client-CPU share gains"
-      ],
-      risks: [
-        "Export rules on China AI chips",
-        "Rival roadmap announcements"
-      ],
-      spark: [171, 167, 162, 158, 152, 149, 153, 147, 143, 150, 155, 151, 160, 158.2]
-    },
-    {
-      symbol: "COST", name: "Costco Wholesale Corp.", sector: "Consumer Staples",
-      action: "watch", score: 68, risk: "low",
-      price: 918.30, target: 985.00, stopLow: 869.00,
-      entryZone: [900.00, 925.00], horizonDays: 10,
-      factors: { momentum: 62, trend: 78, volatility: 82, catalyst: 55 },
-      rationale: "Defensive compounder near fair value; watch for a volume-backed push through consolidation highs.",
-      catalysts: [
-        "Monthly sales prints",
-        "Membership-fee increase lap completes"
-      ],
-      risks: [
-        "Limited upside if the consumer softens"
-      ],
-      spark: [921, 915, 918, 912, 917, 922, 916, 913, 919, 915, 921, 917, 920, 918.3]
-    },
-    {
-      symbol: "XOM", name: "Exxon Mobil Corp.", sector: "Energy",
-      action: "watch", score: 61, risk: "medium",
-      price: 118.90, target: 131.00, stopLow: 111.00,
-      entryZone: [113.00, 120.00], horizonDays: 9,
-      factors: { momentum: 58, trend: 55, volatility: 66, catalyst: 62 },
-      rationale: "Energy perking up as crude stabilizes; range trade until proven otherwise — treat as a watchlist candidate.",
-      catalysts: [
-        "OPEC+ meeting outcome",
-        "Refining-margin recovery data"
-      ],
-      risks: [
-        "Crude selloff on demand worries"
-      ],
-      spark: [122, 119, 121, 117, 115, 118, 116, 114, 117, 115, 119, 117, 120, 118.9]
-    },
-    {
-      symbol: "UNH", name: "UnitedHealth Group", sector: "Healthcare",
-      action: "watch", score: 58, risk: "medium",
-      price: 336.70, target: 365.00, stopLow: 316.00,
-      entryZone: [325.00, 340.00], horizonDays: 10,
-      factors: { momentum: 35, trend: 42, volatility: 52, catalyst: 58 },
-      rationale: "Policy-headline pressure has the stock stretched below trend; needs a stabilization week before any entry.",
-      catalysts: [
-        "Guidance-reset clarity at the January investor day",
-        "Medicare-rate final rule"
-      ],
-      risks: [
-        "Ongoing policy investigations"
-      ],
-      spark: [362, 358, 353, 349, 352, 346, 341, 338, 342, 337, 333, 339, 335, 336.7]
-    },
-    {
-      symbol: "PEP", name: "PepsiCo Inc.", sector: "Consumer Staples",
-      action: "watch", score: 55, risk: "low",
-      price: 146.80, target: 159.00, stopLow: 138.00,
-      entryZone: [142.00, 150.00], horizonDays: 10,
-      factors: { momentum: 44, trend: 50, volatility: 78, catalyst: 52 },
-      rationale: "Defensive but momentum-less; the margin-recovery story needs another quarter to prove out.",
-      catalysts: [
-        "Cost-savings program milestones",
-        "Portfolio shift toward better-for-you SKUs"
-      ],
-      risks: [
-        "Volume declines persist"
-      ],
-      spark: [149, 147, 148, 146, 147, 145, 146, 144, 146, 145, 147, 146, 148, 146.8]
+      "spark": [
+        1081.25,
+        1066.32,
+        1048.88,
+        1036.56,
+        1011.81,
+        1013.51,
+        1019.7,
+        1041.02,
+        1030.56,
+        1047.7,
+        1046.57,
+        1051.81,
+        1053.08,
+        1056.83
+      ]
     }
   ]
 };

@@ -1,0 +1,218 @@
+{
+  "generatedAt": "2026-12-30T11:23:53+00:00",
+  "disclaimer": "Track record of past AI recommendations. Educational only - not financial advice. Entry = recommendation-day close; same-day stop/target ties count as stops (conservative).",
+  "summary": {
+    "totalCalls": 6,
+    "resolved": 0,
+    "open": 6,
+    "wins": 0,
+    "winRatePct": null,
+    "avgR": null,
+    "avgReturnPct": null,
+    "bestR": null,
+    "worstR": null,
+    "openUnrealizedAvgR": 0.0,
+    "evaluatedAt": "2026-12-30T11:23:53+00:00"
+  },
+  "perSymbol": [],
+  "calls": [
+    {
+      "symbol": "XOM",
+      "name": "Exxon Mobil Corp.",
+      "sector": "Energy",
+      "action": "buy",
+      "score": 74,
+      "risk": "medium",
+      "price": 162.84,
+      "target": 174.0,
+      "stopLow": 155.0,
+      "entryZone": [
+        158.0,
+        163.0
+      ],
+      "horizonDays": 7,
+      "factors": {
+        "momentum": 76,
+        "trend": 66,
+        "volatility": 62,
+        "catalyst": 60
+      },
+      "rationale": "The 4.45% five-day gain and 0.89% one-day rise have lifted price 3.13% above SMA20 and 3.22% above SMA200; the 84.3% range position is constructive even though price is 1.58% below SMA50.",
+      "asOf": "2026-12-29",
+      "regimeAtCall": "neutral",
+      "modelAtCall": "deepseek-flash",
+      "status": "open",
+      "exit": null,
+      "exitDate": null,
+      "daysElapsed": 0,
+      "currentClose": 162.84,
+      "unrealizedReturnPct": 0.0,
+      "unrealizedR": 0.0
+    },
+    {
+      "symbol": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "action": "strong_buy",
+      "score": 86,
+      "risk": "low",
+      "price": 446.89,
+      "target": 475.0,
+      "stopLow": 430.0,
+      "entryZone": [
+        440.0,
+        447.0
+      ],
+      "horizonDays": 8,
+      "factors": {
+        "momentum": 78,
+        "trend": 88,
+        "volatility": 90,
+        "catalyst": 62
+      },
+      "rationale": "Trades above all key averages (SMA20 +3.21%, SMA50 +5.67%, SMA200 +23.02%) with a 95.2% 20-day range position and modest 17.9% annualized volatility; the 3.28% five-day gain shows steady leadership.",
+      "asOf": "2026-12-29",
+      "regimeAtCall": "neutral",
+      "modelAtCall": "deepseek-flash",
+      "status": "open",
+      "exit": null,
+      "exitDate": null,
+      "daysElapsed": 0,
+      "currentClose": 446.89,
+      "unrealizedReturnPct": 0.0,
+      "unrealizedR": 0.0
+    },
+    {
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "sector": "Technology",
+      "action": "buy",
+      "score": 77,
+      "risk": "high",
+      "price": 208.53,
+      "target": 225.0,
+      "stopLow": 193.0,
+      "entryZone": [
+        198.0,
+        208.0
+      ],
+      "horizonDays": 7,
+      "factors": {
+        "momentum": 84,
+        "trend": 84,
+        "volatility": 38,
+        "catalyst": 66
+      },
+      "rationale": "Up 23.84% over 20 days and above all key averages (SMA20 +9.32%, SMA50 +15.11%, SMA200 +30.76%) with a 93.9% range position; 44.4% volatility keeps risk high.",
+      "asOf": "2026-12-29",
+      "regimeAtCall": "neutral",
+      "modelAtCall": "deepseek-flash",
+      "status": "open",
+      "exit": null,
+      "exitDate": null,
+      "daysElapsed": 0,
+      "currentClose": 208.53,
+      "unrealizedReturnPct": 0.0,
+      "unrealizedR": 0.0
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms Inc.",
+      "sector": "Communication Services",
+      "action": "buy",
+      "score": 81,
+      "risk": "medium",
+      "price": 722.07,
+      "target": 770.0,
+      "stopLow": 685.0,
+      "entryZone": [
+        700.0,
+        722.0
+      ],
+      "horizonDays": 7,
+      "factors": {
+        "momentum": 74,
+        "trend": 84,
+        "volatility": 58,
+        "catalyst": 60
+      },
+      "rationale": "Above SMA20 (+5.95%), SMA50 (+11.26%) and SMA200 (+14.49%) after a 13.99% 20-day gain; an 81.5% range position and 36.9% volatility fit a buy-on-strength setup.",
+      "asOf": "2026-12-29",
+      "regimeAtCall": "neutral",
+      "modelAtCall": "deepseek-flash",
+      "status": "open",
+      "exit": null,
+      "exitDate": null,
+      "daysElapsed": 0,
+      "currentClose": 722.07,
+      "unrealizedReturnPct": 0.0,
+      "unrealizedR": 0.0
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco Wholesale Corp.",
+      "sector": "Consumer Staples",
+      "action": "watch",
+      "score": 68,
+      "risk": "low",
+      "price": 1056.83,
+      "target": 1110.0,
+      "stopLow": 1015.0,
+      "entryZone": [
+        1030.0,
+        1057.0
+      ],
+      "horizonDays": 8,
+      "factors": {
+        "momentum": 62,
+        "trend": 64,
+        "volatility": 86,
+        "catalyst": 52
+      },
+      "rationale": "Price is roughly flat versus SMA20 (-0.09%) and SMA50 (+0.14%) yet 7.03% above SMA200, with the lowest volatility among the picks (17.6%); a 49.2% range position signals a waiting game.",
+      "asOf": "2026-12-29",
+      "regimeAtCall": "neutral",
+      "modelAtCall": "deepseek-flash",
+      "status": "open",
+      "exit": null,
+      "exitDate": null,
+      "daysElapsed": 0,
+      "currentClose": 1056.83,
+      "unrealizedReturnPct": 0.0,
+      "unrealizedR": 0.0
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Semiconductors",
+      "action": "buy",
+      "score": 79,
+      "risk": "high",
+      "price": 397.98,
+      "target": 430.0,
+      "stopLow": 370.0,
+      "entryZone": [
+        385.0,
+        398.0
+      ],
+      "horizonDays": 7,
+      "factors": {
+        "momentum": 82,
+        "trend": 86,
+        "volatility": 40,
+        "catalyst": 68
+      },
+      "rationale": "A 22.72% 20-day gain with price above SMA20 (+10.81%), SMA50 (+16.81%) and SMA200 (+7.53%); the 92.7% range position confirms strong momentum, though 56.3% volatility argues for sizing discipline.",
+      "asOf": "2026-12-29",
+      "regimeAtCall": "neutral",
+      "modelAtCall": "deepseek-flash",
+      "status": "open",
+      "exit": null,
+      "exitDate": null,
+      "daysElapsed": 0,
+      "currentClose": 397.98,
+      "unrealizedReturnPct": 0.0,
+      "unrealizedR": 0.0
+    }
+  ]
+}
